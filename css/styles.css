@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+/* creates blue gradient, of 50 veiwport height so it splits at middle and starts pattern over */
+body {
+  font-family: Lato;
+  background: linear-gradient(135deg, #d4f1ec 0%, #7f9fc0 45%, #13277a 100%);
+  margin: 0;
+  text-align: center;
+  min-height: 100vh;
+  background-size: 100% 50vh;
+}
+
+h1 {
+  font-family: Arial;
+  text-align: center;
+}
+
+button {
+  background: #0f287c;
+  color: white;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  border: none;
+}
+button:hover {
+  background-color: #e86130;
+}
+
+#select {
+  border-radius: 5px;
+  padding: 0.3rem 0.3rem;
+  width: 24rem;
+  height: rem;
+  border: 1px solid lightgray;
+}
+
+input {
+  border-radius: 5px;
+  padding: 0.3rem 0.3rem;
+  width: 25rem;
+  height: 1.5rem;
+  border: 1px solid lightgray;
+}
+/* Commands for the actual form */
+#form {
+  border: 1rem solid #e0e5ef;
+  background-color: #e0e5ef;
+  width: 20rem;
+  padding: 2rem 7rem 2rem 3.5rem;
+  border-radius: 7px;
+  margin: 0 auto;
+  text-align: left;
+}
+/* Makes font bold, color, and letters, the right size */
+.temperament,
+.breed {
+  color: #0f287c;
+  font-weight: bold;
+  font-size: 0.8rem;
+}
+
+/* Puts red border around input boxes when clicked */
+input:focus {
+  outline: none;
+  border-color: red;
+}
+
+/* Puts red border around input boxes when clicked */
+#select:focus {
+  outline: none;
+  border-color: red;
+}
+
+/* box that holds the cards */
+#breeds {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.75rem;
+  padding: 2rem;
+}
+
+/* Each card */
+.dog-card {
+  background: white;
+  border-radius: 10px;
+  padding: 0.9rem;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* card image */
+.dog-card img {
+  width: 100%;
+  /* wider than tall, so the card stays squarer */
+  aspect-ratio: 4 / 3;
+  background: #f2f2f2;
+  display: block;
+  /* red stripe underneath */
+  border-bottom: 0.25rem solid #e57373;
+}
+
+/* Breed name */
+.dog-card h2,
+.dog-card h3 {
+  color: #36558e;
+  margin: 0.6rem 0 0.4rem;
+}
+
+/* Life span / temperament text */
+.dog-card p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: black;
+}
