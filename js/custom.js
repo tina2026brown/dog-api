@@ -1,8 +1,5 @@
 // shows form
 const form = document.querySelector("#form");
-//  API key for dog API
-const apiKey =
-  "live_DOf2WANoA878fsCTcavxwheRWsRhSvBH6x0dylO5KNPtCHrJJzLHMVzNQHZTuXyQ";
 
 // Image to show when a breed has no picture
 const placeholderImage = "https://placehold.co/300x200?text=No+Image";
