@@ -40,9 +40,7 @@ function getDogs(dataObject) {
   const breedName = dataObject.breed.trim().toLowerCase();
   const temperament = dataObject.temperament.toLowerCase();
 
-  fetch(url, {
-    headers: { "x-api-key": apiKey },
-  })
+  fetch(url)
     .then((response) => response.json())
     .then((data) => {
       console.log(data);
