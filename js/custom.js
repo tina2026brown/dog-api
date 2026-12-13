@@ -1,6 +1,8 @@
 // shows form
 const form = document.querySelector("#form");
-
+const apiKey =
+  "live_wGCTJPx52BRUI9e9ZkHfOJu31FjxxxPmEPrQxphTyYK5nzP78SYAMVBOHlZVFsTk";
+  
 // Image to show when a breed has no picture
 const placeholderImage = "https://placehold.co/300x200?text=No+Image";
 
@@ -40,7 +42,7 @@ function getDogs(dataObject) {
   const breedName = dataObject.breed.trim().toLowerCase();
   const temperament = dataObject.temperament.toLowerCase();
 
-  fetch(url)
+  fetch(url, { headers: { "x-api-key": apiKey } })
     .then((response) => response.json())
     .then((data) => {
       console.log(data);
